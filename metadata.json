@@ -1,0 +1,6 @@
+{
+  "name": "산성비 타자게임",
+  "description": "1단계부터 10단계까지 점점 빨라지는 단어를 막아내는 추억의 한글 산성비 타자 아케이드 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
